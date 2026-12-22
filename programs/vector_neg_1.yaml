@@ -1,0 +1,60 @@
+# Этап 5: поэлементный унарный минус над вектором длины 10.
+# Пример 1: небольшие положительные числа.
+# Вектор лежит в ячейках 100-109, результат пишется в тот же вектор.
+# Исходные данные:      1 2 3 4 5 6 7 8 9 10
+# Ожидаемый результат:  -1 -2 -3 -4 -5 -6 -7 -8 -9 -10
+
+# 1. Заполнить вектор исходными данными.
+- load_const: 1
+- write: 100
+- load_const: 2
+- write: 101
+- load_const: 3
+- write: 102
+- load_const: 4
+- write: 103
+- load_const: 5
+- write: 104
+- load_const: 6
+- write: 105
+- load_const: 7
+- write: 106
+- load_const: 8
+- write: 107
+- load_const: 9
+- write: 108
+- load_const: 10
+- write: 109
+
+# 2. Для каждого элемента: аккумулятор хранит номер элемента, neg 100 берёт
+#    ячейку (100 + номер), меняет знак, write возвращает результат на то же место.
+- load_const: 0
+- neg: 100
+- write: 100
+- load_const: 1
+- neg: 100
+- write: 101
+- load_const: 2
+- neg: 100
+- write: 102
+- load_const: 3
+- neg: 100
+- write: 103
+- load_const: 4
+- neg: 100
+- write: 104
+- load_const: 5
+- neg: 100
+- write: 105
+- load_const: 6
+- neg: 100
+- write: 106
+- load_const: 7
+- neg: 100
+- write: 107
+- load_const: 8
+- neg: 100
+- write: 108
+- load_const: 9
+- neg: 100
+- write: 109

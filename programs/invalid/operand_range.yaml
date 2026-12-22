@@ -1,0 +1,4 @@
+- load_const: 1048576
+- read: 2048
+- write: -1
+- neg: 8192
